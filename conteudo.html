@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Conteúdos Inspiradores</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    body {
+      font-family: 'Poppins', 'Segoe UI', sans-serif;
+      background: linear-gradient(to bottom right, #fdf6f0, #e6f0fa);
+      color: #2d3436;
+      padding: 20px;
+      line-height: 1.6;
+    }
+
+    header {
+      text-align: center;
+      padding: 40px 20px;
+      background: linear-gradient(to right, #a29bfe, #81ecec);
+      color: white;
+      border-radius: 12px;
+      margin-bottom: 30px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+      margin-top: 20px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+      background-color: #fab1a0;
+      padding: 10px 15px;
+      border-radius: 8px;
+      transition: background 0.3s;
+    }
+
+    nav ul li a:hover {
+      background-color: #ff7675;
+    }
+
+    main {
+      max-width: 800px;
+      margin: auto;
+    }
+
+    .conteudo-card {
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 25px;
+      margin-bottom: 20px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.05);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .conteudo-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+
+    .conteudo-card h2 {
+      font-size: 1.4em;
+      margin-bottom: 10px;
+      color: #6c5ce7;
+    }
+
+    .conteudo-card p {
+      font-size: 1em;
+      color: #555;
+    }
+
+    .fade-in {
+      opacity: 0;
+      animation: fadeIn 1s ease forwards;
+    }
+
+    @keyframes fadeIn {
+      to {
+        opacity: 1;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Conteúdos Inspiradores</h1>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Início</a></li>
+        <li><a href="../autoavaliacao.html">Autoavaliação</a></li>
+        <li><a href="../respostas.html">Respostas</a></li>
+        <li><a href="conteudo.html">Conteúdos</a></li>
+        <li><a href="metas.html">Metas</a></li>
+        <li><a href="desabafo.html">Desabafo</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="fade-in">
+    <div class="conteudo-card">
+      <h2><i class="fas fa-book-open" style="color:#6c5ce7;"></i> Devocional da Semana</h2>
+      <p>“Confia no Senhor de todo o teu coração e não te apoies no teu próprio entendimento.” — Provérbios 3:5</p>
+    </div>
+
+    <div class="conteudo-card">
+      <h2><i class="fas fa-lightbulb" style="color:#fab1a0;"></i> Reflexão</h2>
+      <p>Você não precisa estar 100% todos os dias. O importante é continuar caminhando com propósito.</p>
+    </div>
+
+    <div class="conteudo-card">
+      <h2><i class="fas fa-star" style="color:#ffeaa7;"></i> Inspiração</h2>
+      <p>“A jornada é mais importante que o destino.” — valorize cada passo que você dá.</p>
+    </div>
+  </main>
+</body>
+</html>

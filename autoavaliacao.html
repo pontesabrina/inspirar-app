@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Autoavaliação</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      font-family: 'Poppins', 'Segoe UI', sans-serif;
+      background: linear-gradient(to bottom right, #fdf6f0, #e6f0fa);
+      color: #2d3436;
+      padding: 20px;
+      line-height: 1.6;
+    }
+
+    header {
+      text-align: center;
+      padding: 40px 20px;
+      background: linear-gradient(to right, #a29bfe, #81ecec);
+      color: white;
+      border-radius: 12px;
+      margin-bottom: 30px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+      margin-top: 20px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+      background-color: #fab1a0;
+      padding: 10px 15px;
+      border-radius: 8px;
+      transition: background 0.3s;
+    }
+
+    nav ul li a:hover {
+      background-color: #ff7675;
+    }
+
+    main {
+      max-width: 700px;
+      margin: auto;
+    }
+
+    form {
+      background: #fffaf0;
+      padding: 30px;
+      border-radius: 16px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    }
+
+    form h2 {
+      font-size: 1.8em;
+      color: #6c5ce7;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+      color: #2d3436;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 12px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 1em;
+    }
+
+    button {
+      background-color: #ff7675;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+      margin-top: 20px;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background-color: #d63031;
+    }
+
+    .fade-in {
+      opacity: 0;
+      animation: fadeIn 1s ease forwards;
+    }
+
+    @keyframes fadeIn {
+      to {
+        opacity: 1;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Autoavaliação</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="autoavaliacao.html">Autoavaliação</a></li>
+        <li><a href="respostas.html">Respostas</a></li>
+        <li><a href="pages/conteudo.html">Conteúdos</a></li>
+        <li><a href="pages/metas.html">Metas</a></li>
+        <li><a href="pages/desabafo.html">Desabafo</a></li>
+        <li><a href="pages/contato.html">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="fade-in">
+    <form>
+      <h2><i class="fas fa-heart" style="color:#ff7675;"></i> Como você está se sentindo hoje?</h2>
+
+      <label for="emocao">Emoção predominante:</label>
+      <input type="text" id="emocao" name="emocao" placeholder="Ex: tranquila, ansiosa, animada...">
+
+      <label for="pensamento">Pensamento recorrente:</label>
+      <textarea id="pensamento" name="pensamento" rows="4" placeholder="Descreva o que tem passado pela sua mente..."></textarea>
+
+      <label for="acao">Ação que pretende tomar:</label>
+      <textarea id="acao" name="acao" rows="3" placeholder="Ex: conversar com alguém, meditar, estudar..."></textarea>
+
+      <button type="submit">Salvar Reflexão</button>
+    </form>
+  </main>
+</body>
+</html>

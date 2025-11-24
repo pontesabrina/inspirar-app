@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Minhas Respostas</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      font-family: 'Poppins', 'Segoe UI', sans-serif;
+      background: linear-gradient(to bottom right, #fdf6f0, #e6f0fa);
+      color: #2d3436;
+      padding: 20px;
+      line-height: 1.6;
+    }
+
+    header {
+      text-align: center;
+      padding: 40px 20px;
+      background: linear-gradient(to right, #a29bfe, #81ecec);
+      color: white;
+      border-radius: 12px;
+      margin-bottom: 30px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+      margin-top: 20px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+      background-color: #fab1a0;
+      padding: 10px 15px;
+      border-radius: 8px;
+      transition: background 0.3s;
+    }
+
+    nav ul li a:hover {
+      background-color: #ff7675;
+    }
+
+    main {
+      max-width: 800px;
+      margin: auto;
+    }
+
+    .resposta-card {
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 25px;
+      margin-bottom: 20px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.05);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .resposta-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+
+    .resposta-card h2 {
+      font-size: 1.4em;
+      margin-bottom: 10px;
+      color: #6c5ce7;
+    }
+
+    .resposta-card p {
+      font-size: 1em;
+      color: #555;
+      margin-bottom: 8px;
+    }
+
+    .fade-in {
+      opacity: 0;
+      animation: fadeIn 1s ease forwards;
+    }
+
+    @keyframes fadeIn {
+      to {
+        opacity: 1;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Minhas Respostas</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="autoavaliacao.html">Autoavaliação</a></li>
+        <li><a href="respostas.html">Respostas</a></li>
+        <li><a href="pages/conteudo.html">Conteúdos</a></li>
+        <li><a href="pages/metas.html">Metas</a></li>
+        <li><a href="pages/desabafo.html">Desabafo</a></li>
+        <li><a href="pages/contato.html">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="fade-in">
+    <div class="resposta-card">
+      <h2><i class="fas fa-comment-dots" style="color:#6c5ce7;"></i> Reflexão de 20/11</h2>
+      <p><strong>Emoção:</strong> Ansiosa</p>
+      <p><strong>Pensamento:</strong> Tenho me cobrado demais com os estudos.</p>
+      <p><strong>Ação:</strong> Fazer pausas e conversar com alguém de confiança.</p>
+    </div>
+
+    <div class="resposta-card">
+      <h2><i class="fas fa-comment-dots" style="color:#6c5ce7;"></i> Reflexão de 19/11</h2>
+      <p><strong>Emoção:</strong> Tranquila</p>
+      <p><strong>Pensamento:</strong> Estou conseguindo manter uma rotina saudável.</p>
+      <p><strong>Ação:</strong> Continuar com os horários e manter o foco.</p>
+    </div>
+  </main>
+</body>
+</html>
