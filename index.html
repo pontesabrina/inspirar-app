@@ -20,150 +20,6 @@
         .catch((error) => console.error("Erro no Service Worker:", error));
     }
   </script>
-
-  <!-- Estilos internos -->
-  <style>
-    body {
-      font-family: 'Poppins', 'Segoe UI', sans-serif;
-      background: linear-gradient(to bottom right, #fdf6f0, #e6f0fa);
-      color: #2d3436;
-      padding: 20px;
-      line-height: 1.6;
-    }
-
-    header {
-      text-align: center;
-      padding: 40px 20px;
-      background: linear-gradient(to right, #a29bfe, #81ecec);
-      color: white;
-      border-radius: 12px;
-      margin-bottom: 30px;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-    }
-
-    header h1 {
-      font-size: 2.5em;
-      margin-bottom: 10px;
-    }
-
-    nav ul {
-      list-style: none;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 15px;
-      margin-top: 20px;
-    }
-
-    nav ul li a {
-      text-decoration: none;
-      color: white;
-      background-color: #fab1a0;
-      padding: 10px 15px;
-      border-radius: 8px;
-      transition: background 0.3s;
-    }
-
-    nav ul li a:hover {
-      background-color: #ff7675;
-    }
-
-    main {
-      max-width: 900px;
-      margin: auto;
-    }
-
-    .boas-vindas {
-      text-align: center;
-      background: #fffaf0;
-      padding: 30px;
-      border-radius: 16px;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
-      margin-bottom: 40px;
-    }
-
-    .boas-vindas h2 {
-      font-size: 2em;
-      color: #6c5ce7;
-      margin-bottom: 15px;
-    }
-
-    .boas-vindas p {
-      font-size: 1.1em;
-      color: #555;
-      margin-bottom: 20px;
-    }
-
-    .boas-vindas button {
-      background-color: #ff7675;
-      color: white;
-      border: none;
-      padding: 12px 20px;
-      border-radius: 8px;
-      font-weight: bold;
-      cursor: pointer;
-      transition: background 0.3s;
-    }
-
-    .boas-vindas button:hover {
-      background-color: #d63031;
-    }
-
-    .destaques {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 20px;
-      justify-content: center;
-    }
-
-    .meta-card {
-      background: #ffffff;
-      border-radius: 16px;
-      padding: 25px;
-      width: 260px;
-      box-shadow: 0 6px 12px rgba(0,0,0,0.05);
-      transition: transform 0.3s ease, box-shadow 0.3s ease;
-    }
-
-    .meta-card:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
-    }
-
-    .meta-card h2 {
-      font-size: 1.3em;
-      margin-bottom: 10px;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      color: #6c5ce7;
-    }
-
-    .meta-card p {
-      font-size: 1em;
-      color: #555;
-    }
-
-    @media (max-width: 768px) {
-      .destaques {
-        flex-direction: column;
-        align-items: center;
-      }
-
-      .meta-card {
-        width: 90%;
-      }
-    }
-
-    /* Animação fade-in */
-    .fade-in {
-      opacity: 0;
-      animation: fadeIn 1s ease forwards;
-    }
-    @keyframes fadeIn {
-      to { opacity: 1; }
-    }
-  </style>
 </head>
 <body>
   <header>
@@ -173,10 +29,10 @@
         <li><a href="index.html">Início</a></li>
         <li><a href="autoavaliacao.html">Autoavaliação</a></li>
         <li><a href="respostas.html">Respostas</a></li>
-        <li><a href="pages/conteudo.html">Conteúdos</a></li>
-        <li><a href="pages/metas.html">Metas</a></li>
-        <li><a href="pages/desabafo.html">Desabafo</a></li>
-        <li><a href="pages/contato.html">Contato</a></li>
+        <li><a href="conteudo.html">Conteúdos</a></li>
+        <li><a href="metas.html">Metas</a></li>
+        <li><a href="desabafo.html">Desabafo</a></li>
+        <li><a href="contato.html">Contato</a></li>
       </ul>
     </nav>
   </header>
@@ -185,7 +41,7 @@
     <section class="boas-vindas">
       <h2>Bem-vindo ao Minhas Metas Pessoais</h2>
       <p>Uma jornada de autodescoberta e crescimento. Defina metas significativas, acompanhe seu progresso e inspire-se em cada conquista.</p>
-      <button onclick="location.href='pages/metas.html'">Comece Agora</button>
+      <button onclick="location.href='metas.html'">Comece Agora</button>
     </section>
 
     <section class="destaques">
