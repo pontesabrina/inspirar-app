@@ -1,7 +1,7 @@
 const CACHE_NAME = "app-cache-v1";
 
 const FILES_TO_CACHE = [
-  "./",              // raiz
+  "./",
   "./index.html",
   "./style.css",
   "./conteudo.html",
@@ -15,7 +15,6 @@ const FILES_TO_CACHE = [
   "./icon-512.png"
 ];
 
-// Instala e adiciona arquivos ao cache
 self.addEventListener("install", (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME).then((cache) => {
@@ -24,7 +23,6 @@ self.addEventListener("install", (event) => {
   );
 });
 
-// Ativa e limpa caches antigos
 self.addEventListener("activate", (event) => {
   event.waitUntil(
     caches.keys().then((keyList) => {
@@ -39,7 +37,6 @@ self.addEventListener("activate", (event) => {
   );
 });
 
-// Busca no cache primeiro, depois na rede
 self.addEventListener("fetch", (event) => {
   event.respondWith(
     caches.match(event.request).then((response) => {
